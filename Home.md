@@ -30,7 +30,7 @@ Retrieves the measure history of the measure *type* of the person identified by 
 Creates or updates the person *p* in the database.  
 
 ```void saveHealthprofile(int person_id, List<Measure> measures)```  
-Saves all *meausures* as healthprofile for the person identified by *person_id*.  
+Saves all *measures* as healthprofile for the person identified by *person_id*.  
 
 ```void saveMeasure(int person_id, Measure measure, boolean update)```  
 Saves the *measure* for the person for the person identified by *person_id*. The *update* flag indicates whether the existing measure should be replaced/archived.  
@@ -44,7 +44,17 @@ Returns a list of all recipes of the specified *author* containing *search_item*
 Returns a list of ingredients matching the *search_term* in their name.  
 
 ```Recipe saveRecipe(Recipe r)```  
+Saves or updates the specified recipe *r* and returns it.  
+
 ```Recipe addRecipeIngredient(Recipe r, Ingredient ingr, double amount)```  
+Adds the ingredient *ingr* to the recipe *r* as stated in the *amount* parameter.  
+
 ```Recipe removeRecipeIngredient( Recipe r, Ingredient ingr)```  
+Removes the ingredient *ingr* from the recipe *r*.  
+
 ```Recipe replaceRecipeIngredient(Recipe r, Ingredient ingr, double amount)```  
+Adapts the amount of the ingredient *ingr* in the recipe *r* as stated in the *amount* parameter.  
+
+###Health advice
 ```String getHealthAdvice(Person p, List<Recipe> recipes)```  
+Returns a health advice about fitness, weight and meals for the person *p* and the *recipes* he/she wants to consume.
