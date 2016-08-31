@@ -33,7 +33,7 @@ Creates or updates the person *p* in the database.
 Saves all *measures* as healthprofile for the person identified by *person_id*.  
 
 ```void saveMeasure(int person_id, Measure measure, boolean update)```  
-Saves the *measure* for the person for the person identified by *person_id*. The *update* flag indicates whether the existing measure should be replaced/archived.  
+Saves the *measure* for the person identified by *person_id*. The *update* flag indicates whether the existing measure should be replaced/archived.  
 
 ###Recipes
 
