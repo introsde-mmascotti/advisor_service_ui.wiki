@@ -2,7 +2,10 @@
 This service aggregates the functionalities of the [Healthprofile Storage Service](https://github.com/introsde-mmascotti/healthprofile_storage_service), 
 the [Recipe Service](https://github.com/introsde-mmascotti/recipe_service)
 and the [Advisor Service](https://github.com/introsde-mmascotti/advisor_service) in a single webservice 
-in order that they can be consumed by an user agent without calling different webservices.
+in order that they can be consumed by an user agent without calling different webservices.  
+
+## WSDL location
+``` https://isdemm-advisorui.herokuapp.com?wsdl ```   
 
 ##Objects
 For the description of the objects used by this webservice see their description in the webservice where they are defined:
