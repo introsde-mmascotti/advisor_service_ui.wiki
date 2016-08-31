@@ -52,7 +52,7 @@ Saves or updates the specified recipe *r* and returns it.
 ```Recipe addRecipeIngredient(Recipe r, Ingredient ingr, double amount)```  
 Adds the ingredient *ingr* to the recipe *r* as stated in the *amount* parameter.  
 
-```Recipe removeRecipeIngredient( Recipe r, Ingredient ingr)```  
+```Recipe removeRecipeIngredient(Recipe r, Ingredient ingr)```  
 Removes the ingredient *ingr* from the recipe *r*.  
 
 ```Recipe replaceRecipeIngredient(Recipe r, Ingredient ingr, double amount)```  
